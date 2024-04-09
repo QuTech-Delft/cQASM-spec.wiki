@@ -1,3 +1,3 @@
-# [Home](https://github.com/QuTech-Delft/OpenSquirrel/wiki/Home)
+# [Home](https://github.com/QuTech-Delft/cQASM-spec/wiki)
 
 # [Documentation](https://github.com/QuTech-Delft/cQASM-spec/wiki/Documentation)
