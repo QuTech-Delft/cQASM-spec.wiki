@@ -9,6 +9,8 @@ The documentation is generated using [MkDocs](https://www.mkdocs.org).
         language-specification  # The cQASM language specification
         index.md                # The documentation homepage.
 
+We use [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/), a documentation framework on top of MkDocs.
+
 In order to build cQASM-spec documentation, run the following command in the root directory
 
 ```shell
