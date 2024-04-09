@@ -1,6 +1,6 @@
 ## MkDocs
 
-The documentation is generated using [MkDocs](https://www.mkdocs.org).
+The documentation, _i.e._, the cQASM language specification, is generated using [MkDocs](https://www.mkdocs.org).
 
     mkdocs.yml                  # The configuration file.
     mkdocs-base.yml             # Base configuration file.
@@ -11,7 +11,7 @@ The documentation is generated using [MkDocs](https://www.mkdocs.org).
 
 We use [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/), a documentation framework on top of MkDocs.
 
-In order to build cQASM-spec documentation, run the following command in the root directory
+In order to build the documentation, run the following command in the root directory
 
 ```shell
 mkdocs build
