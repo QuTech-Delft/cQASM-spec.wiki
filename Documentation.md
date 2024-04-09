@@ -9,24 +9,24 @@ The documentation is generated using [MkDocs](https://www.mkdocs.org).
         language-specification  # The cQASM language specification
         index.md                # The documentation homepage.
 
-In order to build cQASM-spec documentation, run the following command in the root directory:
+In order to build cQASM-spec documentation, run the following command in the root directory
 
 ```shell
 mkdocs build
 ```
 
-You can serve the documentation locally to see, e.g., what the changes will look like in the browser:
+You can serve the documentation locally at <http://localhost:8000> by running
 ```shell
 mkdocs serve
 ```
 
-The docs are hosted on GitHub pages. To deploy the docs run:
+The docs are hosted on [GitHub pages](https://qutech-delft.github.io/cQASM-spec/). To deploy the docs there run
 ```shell
 mkdocs gh-deploy
 ```
+### Using the Docker Container
 
 The documentation can also be viewed via the provisioned Docker container.
-
 Run the docker container with the following command
 
 ```shell
