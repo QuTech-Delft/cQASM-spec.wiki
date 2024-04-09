@@ -20,7 +20,7 @@ You can serve the documentation locally at <http://localhost:8000> by running
 mkdocs serve
 ```
 
-The docs are hosted on [GitHub pages](https://qutech-delft.github.io/cQASM-spec/). To deploy the docs there run
+The docs, _i.e._ the cQASM language specification, are hosted on through [GitHub pages](https://qutech-delft.github.io/cQASM-spec/). To deploy the docs there run
 ```shell
 mkdocs gh-deploy
 ```
