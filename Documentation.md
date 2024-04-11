@@ -11,12 +11,6 @@ The documentation, _i.e._, the cQASM language specification, is generated using 
 
 We use [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/), a documentation framework on top of MkDocs.
 
-In order to build the documentation, run the following command in the root directory
-
-```shell
-mkdocs build
-```
-
 You can serve the documentation locally at <http://localhost:8000> by running
 ```shell
 mkdocs serve
